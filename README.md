@@ -20,4 +20,4 @@
 
 ## 访问
 
-https://news.fireflylabs.studio
+https://news.fireflylabs.page
